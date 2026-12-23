@@ -3,15 +3,17 @@
   <img src="./assets/engineer-platform.gif" width="100%" alt="Sharmista Panyam, Cloud Platform Engineer: provisioning Terraform infrastructure, configuring EC2, deploying Kubernetes workloads, and monitoring CloudWatch.">
 </picture>
 
-## About me
+# Welcome to my little corner of the cloud!
 
-Hey, I'm Sharmista! Welcome to my little corner of the cloud.
+I'm a Cloud Platform Engineer who loves working with cloud infrastructure. I enjoy building cloud solutions by bringing together different components across networking, security, compute, storage, databases, application integration, machine learning, and monitoring.
 
-I'm passionate about cloud engineering and DevOps, and I love figuring out how things work behind the scenes. I enjoy building infrastructure, automating tasks, troubleshooting problems, and finding ways to make systems more secure, reliable, and efficient.
+What fascinates me most about cloud engineering is that every use case calls for a different combination of components, and there's often more than one way to solve the same problem.
 
-I'm always curious to explore new technologies and put what I learn into practice through hands-on projects. There's something incredibly rewarding about seeing an idea come together and actually work.
+In my free time, I like to play around with different cloud components, understand their behaviour, deliberately simulate failures, and figure out how to troubleshoot them. For me, that's part of the fun of learning.
 
-This GitHub is a space where I share my projects, experiment with new ideas, and document my growth throughout my cloud journey.
+As a platform engineer, I also wear the hat of an internal platform developer, building platforms and tools that make life a little easier for other developers.
+
+This little space documents my cloud journey as an attempt to see the cloud through my lens.
 
 ## Main skills
 
